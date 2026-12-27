@@ -62,3 +62,4 @@ Turn on version history from day one and learn the file history view before you 
 Obsidian and Obsidian Sync are products of Dynalist Inc. Obsidian Sync Personal is a paid subscription tier. Feature availability may differ between app versions and platforms.
 
 <!-- m:270ffd86b7 -->
+
